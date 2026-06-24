@@ -1,0 +1,10 @@
+# Local Development Configuration Template
+# Copy this file to application-local.properties and add your actual API keys
+
+# GitHub Integration
+github.token=ghp_your_actual_github_token
+
+# AI Service Configuration (choose one)
+openai.api.key=sk-your_actual_openai_key
+# OR for Gemini (free alternative)
+gemini.api.key=your_actual_gemini_key
